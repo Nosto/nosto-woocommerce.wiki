@@ -1,6 +1,6 @@
 WordPress uses SVN to manage their Plugin Directory. In order to do a new release of [Nosto for WooCommerce](https://wordpress.org/plugins/nosto-for-woocommerce/) you need to commit the changes to the SVN [repository](http://plugins.svn.wordpress.org/nosto-for-woocommerce/).
 
-This is is the simplest way to create a new release:
+This is the simplest way to create a new release:
 
 1. Keep a separate checkout of the SVN repository just for releasing new versions (develop in this Git repository) 
 2. Once you have a new version pushed and tagged on master, download the source code zip package from GitHub and apply it directly on `trunk` in your SVN checkout (the file structure is identical)
