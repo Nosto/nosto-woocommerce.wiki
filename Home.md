@@ -1,4 +1,4 @@
-Welcome to the nosto-woocommerce-extension wiki!
+Welcome to the Nosto for WooCommerce wiki!
 
 * [[Technical implementation]]
 * [[New Releases]]
