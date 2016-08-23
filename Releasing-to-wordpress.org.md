@@ -2,7 +2,7 @@ WordPress uses SVN to manage their Plugin Directory. In order to do a new releas
 
 This is the simplest way to create a new release:
 
-1. Keep a separate checkout of the SVN repository just for releasing new versions (develop in this Git repository) 
+1. Keep a separate checkout of the SVN repository just for releasing new versions (develop in this Git repository). Remember always to update the stable tag in readme.txt 
 2. Once you have a new version pushed and tagged on master, run the phing `./vendor/bin/phing  -verbose -Dversion=X.X.X`command to build the package and source files. Copy all files under `build/src`to the directory where SVN repo is checked out 
 3. Review the changes with the svn diff command
 4. Commit everything in one big commit with appropriate commit message, i.e. `svn ci -m "commit message"`
